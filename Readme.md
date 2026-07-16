@@ -1,2 +1,2 @@
-# Mi Proyecto Capacitacion Yamana
+# Mi Proyecto en la Capacitacion de Yamana
 # Mi Proyecto :)
